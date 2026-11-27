@@ -1,0 +1,34 @@
+[
+  {
+    "file": "1-overview.png",
+    "path": "#/",
+    "viewport": {
+      "width": 1280,
+      "height": 1150
+    }
+  },
+  {
+    "file": "2-explorer.png",
+    "path": "#/explorer?indicator=inflation&from=2019&to=2024&island=Java",
+    "viewport": {
+      "width": 1280,
+      "height": 1150
+    }
+  },
+  {
+    "file": "3-charts.png",
+    "path": "#/charts",
+    "viewport": {
+      "width": 1280,
+      "height": 950
+    }
+  },
+  {
+    "file": "4-overview-phone.png",
+    "path": "#/",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    }
+  }
+]
