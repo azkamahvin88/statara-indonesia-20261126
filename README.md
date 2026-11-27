@@ -1,8 +1,8 @@
 # Statara — Indonesia in Numbers
 
-[![make.fun bounty](https://make.fun/api/badge/best-national-statistics-site-20261126-0539)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun leaderboard](https://make.fun/api/badge/best-national-statistics-site-20261126-0539/leaderboard)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun entries](https://make.fun/api/badge/best-national-statistics-site-20261126-0539/entries)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun bounty](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![Rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/azkamahvin88/statara-indonesia-20261126/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![Reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/azkamahvin88/statara-indonesia-20261126/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 
 An entry for the make.fun bounty
 [Make the best national statistics site](https://make.fun/bounty/best-national-statistics-site-20261126-0539).
